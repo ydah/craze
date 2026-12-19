@@ -1,25 +1,19 @@
-<div align="center">
-  <img src="assets/logo-header.svg" alt="craze header logo">
-  <p align="center">
+<h1 align="center">
+  <a href="https://ydah.github.io/craze/"><img src="assets/logo-header.svg" width="320" alt=""></a><br>
+  craze
+</h1>
+
+<p align="center">
     <strong>A modern static site generator for Ruby with Vite/Tailwind integration</strong>
   </p>
 
 <p align="center">
   <a href="https://rubygems.org/gems/craze"><img src="https://img.shields.io/gem/v/craze?style=flat-square&amp;label=gem&amp;color=319e8c&amp;logo=rubygems&amp;logoColor=white" alt="RubyGems version"></a>
-  <a href="https://rubygems.org/gems/craze"><img src="https://img.shields.io/gem/dt/craze?style=flat-square&amp;label=downloads&amp;color=4d69af" alt="Total RubyGems downloads"></a>
   <a href="craze.gemspec"><img src="https://img.shields.io/badge/Ruby-3.2%2B-cc342d?style=flat-square&amp;logo=ruby&amp;logoColor=white" alt="Ruby &gt;= 3.2.0"></a>
   <a href="https://github.com/ydah/craze/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/craze/ci.yml?style=flat-square&amp;branch=main&amp;label=CI" alt="CI status"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-356aa0?style=flat-square" alt="MIT license"></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/ydah/craze/actions/workflows/codeql.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/craze/codeql.yml?style=flat-square&amp;branch=main&amp;label=CodeQL" alt="CodeQL status"></a>
-  <a href="https://ydah.github.io/craze/"><img src="https://img.shields.io/badge/website-project-317a66?style=flat-square" alt="Website"></a>
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/changelog-history-626b80?style=flat-square" alt="Changelog"></a>
-  <a href="https://github.com/ydah/craze/issues"><img src="https://img.shields.io/github/issues/ydah/craze?style=flat-square&amp;label=issues" alt="Open issues"></a>
-</p>
-
-</div>
+<p align="center"><a href="https://ydah.github.io/craze/">Website</a></p>
 
 <p align="center">
   <a href="#features">Features</a> ·
