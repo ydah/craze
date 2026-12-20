@@ -31,7 +31,7 @@ Gem::Specification.new do |spec|
   spec.executables = ['craze']
   spec.require_paths = ['lib']
 
-  spec.add_dependency 'commonmarker', '~> 2.10.1'
+  spec.add_dependency 'commonmarker', '>= 2.10.1', '< 3.1.0'
   spec.add_dependency 'listen', '~> 3.9'
   spec.add_dependency 'logger', '~> 1.6'
   spec.add_dependency 'thor', '~> 1.3'
