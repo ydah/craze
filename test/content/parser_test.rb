@@ -25,7 +25,7 @@ class ParserTest < Minitest::Test
     assert_equal 'Test Post', result[:front_matter]['title']
     assert_equal Date.new(2026, 1, 15), result[:front_matter]['date']
     assert_equal %w[ruby test], result[:front_matter]['tags']
-    assert_includes result[:html], 'Hello World</h1>'
+    assert_match %r{<h1 id="hello-world">Hello World<a href="#hello-world"[^>]*></a></h1>}, result[:html]
     assert_includes result[:html], '<p>This is a test.</p>'
   end
 
@@ -35,7 +35,7 @@ class ParserTest < Minitest::Test
     result = @parser.parse(content)
 
     assert_empty result[:front_matter]
-    assert_includes result[:html], 'Just Markdown</h1>'
+    assert_match %r{<h1 id="just-markdown">Just Markdown<a href="#just-markdown"[^>]*></a></h1>}, result[:html]
   end
 
   def test_parse_empty_front_matter
@@ -49,7 +49,7 @@ class ParserTest < Minitest::Test
     result = @parser.parse(content)
 
     assert_empty result[:front_matter]
-    assert_includes result[:html], 'Content</h1>'
+    assert_match %r{<h1 id="content">Content<a href="#content"[^>]*></a></h1>}, result[:html]
   end
 
   def test_parse_file
